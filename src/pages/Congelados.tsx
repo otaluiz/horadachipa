@@ -280,7 +280,7 @@ const Congelados = () => {
             </p>
           </div>
 
-          <div className="space-y-16">
+          <div className="space-y-20">
             {[
               {
                 id: 1,
@@ -331,58 +331,78 @@ const Congelados = () => {
                 ]
               }
             ].map((method, index) => (
-              <Card key={method.id} className="border-2 border-brand-yellow/30 hover:border-brand-yellow hover:shadow-2xl hover:shadow-brand-yellow/20 transition-all duration-500 bg-brand-white/95 backdrop-blur-sm overflow-hidden">
-                <div className={`grid lg:grid-cols-2 gap-0 ${index % 2 === 1 ? 'lg:grid-flow-col-dense' : ''}`}>
-                  <div className={`${index % 2 === 1 ? 'lg:order-2' : ''}`}>
-                    <LazyImage
-                      src={method.image}
-                      alt={method.title}
-                      className="w-full h-64 lg:h-full object-cover hover:scale-105 transition-transform duration-700"
-                    />
-                  </div>
-                  <div className={`p-8 lg:p-12 flex flex-col justify-center ${index % 2 === 1 ? 'lg:order-1' : ''}`}>
-                    <div className="mb-8">
-                      <div className="flex items-center gap-4 mb-4">
-                        <div className="p-3 bg-brand-yellow/20 rounded-full text-brand-black">
-                          {method.icon}
-                        </div>
-                        <h3 className="text-3xl md:text-4xl text-brand-black font-bold">
-                          {method.title}
-                        </h3>
-                      </div>
-                      
-                      <div className="flex gap-6 mb-6">
-                        <div className="text-center">
-                          <div className="text-2xl font-bold text-brand-yellow">{method.temperature}</div>
-                          <div className="text-sm text-brand-black/70 font-medium">Temperatura</div>
-                        </div>
-                        <div className="text-center">
-                          <div className="text-2xl font-bold text-brand-yellow">{method.time}</div>
-                          <div className="text-sm text-brand-black/70 font-medium">Tempo</div>
-                        </div>
-                      </div>
-                      
-                      <p className="text-lg text-brand-black/80 font-medium leading-relaxed mb-6">
-                        {method.description}
-                      </p>
-                    </div>
-                    
-                    <div>
-                      <h4 className="font-bold text-brand-black mb-4 text-xl">Passo a Passo:</h4>
-                      <div className="space-y-3">
-                        {method.steps.map((step, stepIndex) => (
-                          <div key={stepIndex} className="flex items-start gap-3">
-                            <div className="w-6 h-6 bg-brand-yellow rounded-full flex items-center justify-center text-brand-black font-bold text-sm flex-shrink-0 mt-0.5">
-                              {stepIndex + 1}
-                            </div>
-                            <span className="text-brand-black/80 font-medium leading-relaxed">{step}</span>
-                          </div>
-                        ))}
-                      </div>
+              <div key={method.id} className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                {/* Imagem */}
+                <div className={`relative ${index % 2 === 1 ? 'lg:order-2' : ''}`}>
+                  <div className={`transform transition-all duration-1000 ${
+                    visibleProducts.includes(method.id)
+                      ? 'translate-x-0 opacity-100'
+                      : index % 2 === 1 ? 'translate-x-10 opacity-0' : '-translate-x-10 opacity-0'
+                  }`}>
+                    <div className="relative group overflow-hidden rounded-2xl shadow-2xl">
+                      <LazyImage
+                        src={method.image}
+                        alt={method.title}
+                        className="w-full h-64 lg:h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-brand-black/20 to-transparent"></div>
                     </div>
                   </div>
                 </div>
-              </Card>
+
+                {/* Card com conteúdo */}
+                <div className={`${index % 2 === 1 ? 'lg:order-1' : ''}`}>
+                  <div className={`transform transition-all duration-1000 delay-200 ${
+                    visibleProducts.includes(method.id)
+                      ? 'translate-x-0 opacity-100'
+                      : index % 2 === 1 ? '-translate-x-10 opacity-0' : 'translate-x-10 opacity-0'
+                  }`}>
+                    <Card className="border-2 border-brand-yellow/30 hover:border-brand-yellow hover:shadow-2xl hover:shadow-brand-yellow/20 transition-all duration-500 bg-brand-white/95 backdrop-blur-sm">
+                      <CardContent className="p-8">
+                        <div className="mb-6">
+                          <div className="flex items-center gap-4 mb-4">
+                            <div className="p-3 bg-brand-yellow/20 rounded-full text-brand-black">
+                              {method.icon}
+                            </div>
+                            <h3 className="text-2xl lg:text-3xl text-brand-black font-bold">
+                              {method.title}
+                            </h3>
+                          </div>
+                          
+                          <div className="flex gap-6 mb-6">
+                            <div className="text-center">
+                              <div className="text-xl lg:text-2xl font-bold text-brand-yellow">{method.temperature}</div>
+                              <div className="text-sm text-brand-black/70 font-medium">Temperatura</div>
+                            </div>
+                            <div className="text-center">
+                              <div className="text-xl lg:text-2xl font-bold text-brand-yellow">{method.time}</div>
+                              <div className="text-sm text-brand-black/70 font-medium">Tempo</div>
+                            </div>
+                          </div>
+                          
+                          <p className="text-base lg:text-lg text-brand-black/80 font-medium leading-relaxed mb-6">
+                            {method.description}
+                          </p>
+                        </div>
+                        
+                        <div>
+                          <h4 className="font-bold text-brand-black mb-4 text-lg">Passo a Passo:</h4>
+                          <div className="space-y-3">
+                            {method.steps.map((step, stepIndex) => (
+                              <div key={stepIndex} className="flex items-start gap-3">
+                                <div className="w-6 h-6 bg-brand-yellow rounded-full flex items-center justify-center text-brand-black font-bold text-sm flex-shrink-0 mt-0.5">
+                                  {stepIndex + 1}
+                                </div>
+                                <span className="text-brand-black/80 font-medium leading-relaxed text-sm lg:text-base">{step}</span>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </div>
+              </div>
             ))}
           </div>
         </div>
