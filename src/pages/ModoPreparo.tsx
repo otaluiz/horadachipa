@@ -123,7 +123,7 @@ const ModoPreparo = () => {
                               <img
                                 src={method.image}
                                 alt={method.title}
-                                className="w-full h-auto max-w-[100px] lg:max-w-[120px] object-contain drop-shadow-2xl"
+                                className="w-full h-auto max-w-[80px] lg:max-w-[100px] object-contain drop-shadow-2xl"
                                 loading="lazy"
                               />
                             </div>
@@ -132,7 +132,7 @@ const ModoPreparo = () => {
                         
                         {/* Card à direita */}
                         <div className="flex justify-center items-center">
-                          <Card className="border-2 border-brand-yellow/30 hover:border-brand-yellow hover:shadow-2xl hover:shadow-brand-yellow/20 transition-all duration-500 bg-brand-white/95 backdrop-blur-sm overflow-hidden w-full max-w-[280px]">
+                          <Card className="border-2 border-brand-yellow/30 hover:border-brand-yellow hover:shadow-2xl hover:shadow-brand-yellow/20 transition-all duration-500 bg-brand-white/95 backdrop-blur-sm overflow-hidden w-full max-w-[240px]">
                             <CardHeader className="pb-4">
                               <div className="flex items-center gap-3 mb-4">
                                 <div className="p-2 bg-brand-yellow/20 rounded-lg text-brand-black hover:bg-brand-yellow/30 transition-colors duration-300">
@@ -179,7 +179,7 @@ const ModoPreparo = () => {
                       <>
                         {/* Card à esquerda */}
                         <div className="flex justify-center items-center">
-                          <Card className="border-2 border-brand-yellow/30 hover:border-brand-yellow hover:shadow-2xl hover:shadow-brand-yellow/20 transition-all duration-500 bg-brand-white/95 backdrop-blur-sm overflow-hidden w-full max-w-[280px]">
+                          <Card className="border-2 border-brand-yellow/30 hover:border-brand-yellow hover:shadow-2xl hover:shadow-brand-yellow/20 transition-all duration-500 bg-brand-white/95 backdrop-blur-sm overflow-hidden w-full max-w-[240px]">
                             <CardHeader className="pb-4">
                               <div className="flex items-center gap-3 mb-4">
                                 <div className="p-2 bg-brand-yellow/20 rounded-lg text-brand-black hover:bg-brand-yellow/30 transition-colors duration-300">
@@ -230,7 +230,7 @@ const ModoPreparo = () => {
                               <img
                                 src={method.image}
                                 alt={method.title}
-                                className="w-full h-auto max-w-[100px] lg:max-w-[120px] object-contain drop-shadow-2xl"
+                                className="w-full h-auto max-w-[80px] lg:max-w-[100px] object-contain drop-shadow-2xl"
                                 loading="lazy"
                               />
                             </div>
