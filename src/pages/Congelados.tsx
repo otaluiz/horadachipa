@@ -146,7 +146,13 @@ const Congelados = () => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             const productId = parseInt(entry.target.getAttribute('data-product-id') || '0');
-            setVisibleProducts(prev => [...prev, productId]);
+            const methodId = parseInt(entry.target.getAttribute('data-method-id') || '0');
+            if (productId) {
+              setVisibleProducts(prev => [...prev, productId]);
+            }
+            if (methodId) {
+              setVisibleProducts(prev => [...prev, methodId]);
+            }
           }
         });
       },
@@ -154,7 +160,10 @@ const Congelados = () => {
     );
 
     const productElements = document.querySelectorAll('[data-product-id]');
+    const methodElements = document.querySelectorAll('[data-method-id]');
+    
     productElements.forEach(el => observer.observe(el));
+    methodElements.forEach(el => observer.observe(el));
 
     return () => observer.disconnect();
   }, []);
@@ -330,24 +339,24 @@ const Congelados = () => {
                   "Retire quando estiverem douradas e crocantes"
                 ]
               }
-            ].map((method, index) => (
-              <div key={method.id} className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-                {/* Imagem sem fundo */}
-                <div className={`${index % 2 === 1 ? 'lg:order-2' : ''}`}>
-                  <div className={`transform transition-all duration-1000 ${
-                    visibleProducts.includes(method.id)
-                      ? 'translate-x-0 opacity-100'
-                      : index % 2 === 1 ? 'translate-x-10 opacity-0' : '-translate-x-10 opacity-0'
-                  }`}>
-                    <div className="w-full max-w-[400px] mx-auto">
-                      <LazyImage
-                        src={method.image}
-                        alt={method.title}
-                        className="w-full h-auto object-cover"
-                      />
-                    </div>
-                  </div>
-                </div>
+             ].map((method, index) => (
+               <div key={method.id} data-method-id={method.id} className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                 {/* Imagem sem fundo com efeito zoom */}
+                 <div className={`${index % 2 === 1 ? 'lg:order-2' : ''}`}>
+                   <div className={`transform transition-all duration-1000 ${
+                     visibleProducts.includes(method.id)
+                       ? 'translate-x-0 opacity-100'
+                       : index % 2 === 1 ? 'translate-x-10 opacity-0' : '-translate-x-10 opacity-0'
+                   }`}>
+                     <div className="w-full max-w-[400px] mx-auto overflow-hidden rounded-lg">
+                       <LazyImage
+                         src={method.image}
+                         alt={method.title}
+                         className="w-full h-auto object-cover transition-transform duration-500 hover:scale-110 cursor-pointer"
+                       />
+                     </div>
+                   </div>
+                 </div>
 
                 {/* Conteúdo dentro de card */}
                 <div className={`${index % 2 === 1 ? 'lg:order-1' : ''}`}>
