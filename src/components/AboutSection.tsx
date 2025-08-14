@@ -26,7 +26,7 @@ const AboutSection = () => {
   ];
 
   return (
-    <section id="sobre" className="py-12 sm:py-16 lg:py-20 bg-background">
+  <section id="sobre" className="py-12 sm:py-16 lg:py-20 bg-background">
       <div className="container mx-auto px-3 sm:px-4">
         <div className="text-center mb-12 sm:mb-16">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-brand-black mb-4 sm:mb-6">
@@ -59,7 +59,7 @@ const AboutSection = () => {
         </div>
 
         <div className="max-w-4xl mx-auto">
-          <Card className="border-2 border-brand-yellow/30 bg-brand-yellow/5">
+          <Card className="border-2 border-brand-yellow/30">
             <CardContent className="p-6 sm:p-8">
               <div className="text-center">
                 <h3 className="text-xl sm:text-2xl font-bold text-brand-black mb-3 sm:mb-4">
@@ -86,7 +86,7 @@ const AboutSection = () => {
               📍Avenidas das Torres:<br />
                 Segunda à Sexta: 5:00 às 11:00 e 13:30 às 18:30<br />
                 Sábado: 5:00 às 12:00 <br/>
-                Domingo: 5:00 às 12:00 <br/>
+                Domingo: 5:00 às 12:00 <br/><br/>
               📍Av. Balneário Dr Meirelles:<br />
                 Segunda à Sexta: 4:30 às 11:00 e 13:30 às 20:00<br />
                 Sábado: 4:30 às 18:00 <br />

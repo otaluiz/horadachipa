@@ -185,7 +185,6 @@ const MenuSection = () => {
       items: [
         { name: "Água", description: "Água mineral natural" },
         { name: "Água com gás", description: "Água mineral com gás" },
-        { name: "Refrigerante lata", description: "Diversas opções em lata" },
         { name: "Pepsi, Coca Cola, Fanta, Sprite", description: "Clássicos refrigerantes em lata" },
         { name: "Schweppes, Guaraná Antártica", description: "Sabores especiais em lata" },
         { name: "Pepsi e Coca sem açúcar lata", description: "Opções zero açúcar" },
