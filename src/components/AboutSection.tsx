@@ -84,8 +84,9 @@ const AboutSection = () => {
               <p>🕒 Horário:</p>
               <p className="text-sm sm:text-base mb-2">
               📍Avenidas das Torres:<br />
-                Segunda à Sexta: 5:30 às 11:30 e 13:00 às 18:00<br />
-                Sábado: 5:00 às 11:30 <br/>
+                Segunda à Sexta: 5:00 às 11:00 e 13:30 às 18:30<br />
+                Sábado: 5:00 às 12:00 <br/>
+                Domingo: 5:00 às 12:00 <br/>
               📍Av. Balneário Dr Meirelles:<br />
                 Segunda à Sexta: 5:30 às 11:30 e 13:00 às 18:00<br />
                 Sábado: 5:30 às 11:30 e 13:00 às 18:00
