@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import { LazyImage } from "@/components/ui/lazy-image";
 import { FileText, ChefHat, Clock, Thermometer, Zap } from "lucide-react";
 import { Toaster } from "@/components/ui/sonner";
+import SEOHead from "@/components/SEOHead";
 
 const Congelados = () => {
   const [visibleProducts, setVisibleProducts] = useState<number[]>([]);
@@ -176,7 +177,13 @@ const Congelados = () => {
 
 
   return (
-    <div className="min-h-screen bg-background">
+    <>
+      <SEOHead 
+        title="Produtos Congelados | A Hora da Chipa - Chipas e Pão de Queijo para Assar"
+        description="Chipas congeladas tradicionais paraguaias, pão de queijo mineiro e goiano. Produtos artesanais prontos para assar em casa. Veja nosso catálogo completo!"
+        keywords="produtos congelados, chipa congelada, pão de queijo congelado, assar em casa, tradicional, goiabada, carne seca, frango"
+      />
+      <div className="min-h-screen bg-background">
       <Navigation />
 
       {/* Hero Section */}
@@ -434,9 +441,10 @@ const Congelados = () => {
         </div>
       </section>
 
-      <Footer />
       <Toaster />
-    </div>
+      <Footer />
+      </div>
+    </>
   );
 };
 

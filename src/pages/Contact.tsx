@@ -5,6 +5,7 @@ import { useNavigate } from "react-router-dom";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SEOHead from "@/components/SEOHead";
 
 const openGoogleMaps = () => {
   window.open("https://maps.app.goo.gl/jMyDzTQcM9KQoSWb7", "_blank");
@@ -26,7 +27,13 @@ const Contact = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <>
+      <SEOHead 
+        title="Contato | A Hora da Chipa - Localização e Horários em Cuiabá"
+        description="Entre em contato com A Hora da Chipa. Endereços, telefones, horários de funcionamento e como chegar às nossas lojas em Cuiabá - MT."
+        keywords="contato hora da chipa, endereço cuiabá, telefone, horário funcionamento, localização"
+      />
+      <div className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero Section */}
@@ -194,7 +201,8 @@ const Contact = () => {
       </section>
       <Footer />
       <WhatsAppFloat />
-    </div>
+      </div>
+    </>
   );
 };
 

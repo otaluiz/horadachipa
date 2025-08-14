@@ -4,6 +4,7 @@ import MenuSection from "@/components/MenuSection";
 import AboutSection from "@/components/AboutSection";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import SEOHead from "@/components/SEOHead";
 import { motion } from "framer-motion";
 import { useEffect } from "react";
 
@@ -23,12 +24,18 @@ const Index = () => {
   }, []);
 
   return (
-    <motion.div 
-      className="min-h-screen"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.5 }}
-    >
+    <>
+      <SEOHead 
+        title="A Hora da Chipa | Chipas Paraguaias e Pão de Queijo Artesanal em Cuiabá"
+        description="Chipas tradicionais paraguaias, pão de queijo mineiro e produtos congelados artesanais em Cuiabá. Sabor autêntico, qualidade garantida. Peça já seu delivery!"
+        keywords="chipa paraguaia, pão de queijo, Cuiabá, artesanal, delivery, congelados, tradicional, mineiro, goiano, biscoito"
+      />
+      <motion.div 
+        className="min-h-screen"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.5 }}
+      >
       <Navigation />
       <motion.div
         initial={{ y: 20, opacity: 0 }}
@@ -53,7 +60,8 @@ const Index = () => {
       </motion.div>
       <Footer />
       <WhatsAppFloat />
-    </motion.div>
+      </motion.div>
+    </>
   );
 };
 
