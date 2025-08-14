@@ -339,7 +339,7 @@ const Congelados = () => {
                       ? 'translate-x-0 opacity-100'
                       : index % 2 === 1 ? 'translate-x-10 opacity-0' : '-translate-x-10 opacity-0'
                   }`}>
-                    <div className="w-full max-w-[200px] mx-auto">
+                    <div className="w-full max-w-[400px] mx-auto">
                       <LazyImage
                         src={method.image}
                         alt={method.title}
