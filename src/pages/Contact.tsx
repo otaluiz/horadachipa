@@ -88,11 +88,13 @@ const Contact = () => {
               <CardContent className="p-4 sm:p-6">
                 <div className="space-y-2">
                    <p className="text-brand-black/90 font-medium text-sm sm:text-base">📍 Av.Das torres:</p>
-                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Segunda a Sexta: 5:30 às 11:30 e 13:00 as 18:00</p>
-                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Sábado: 05:00 às 11:30</p>
+                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Segunda à Sexta: 5:00 às 11:00 e 13:30 às 18:30</p>
+                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Sábado: 5:00 às 12:00</p>
+                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Domingo: 5:00 às 12:00</p>
                    <p className="text-brand-black/90 font-medium text-sm sm:text-base">📍 Av. Balneário Dr Meirelles:</p>
-                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Segunda a Sexta: 5:30 às 11:30 e 13:00 as 18:00</p>
-                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Sábado: 5:30 às 11:30 e 13:00 as 18:00</p>
+                  <p className="text-brand-black/90 font-medium text-sm sm:text-base"> Segunda à Sexta: 4:30 às 11:00 e 13:30 às 20:00</p>
+                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Sábado: 4:30 às 18:00</p>
+                  <p className="text-brand-black/90 font-medium text-sm sm:text-base">Domingo: 4:30 às 12:00</p>
                 </div>
               </CardContent>
             </Card>

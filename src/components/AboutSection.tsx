@@ -88,8 +88,9 @@ const AboutSection = () => {
                 Sábado: 5:00 às 12:00 <br/>
                 Domingo: 5:00 às 12:00 <br/>
               📍Av. Balneário Dr Meirelles:<br />
-                Segunda à Sexta: 5:30 às 11:30 e 13:00 às 18:00<br />
-                Sábado: 5:30 às 11:30 e 13:00 às 18:00
+                Segunda à Sexta: 4:30 às 11:00 e 13:30 às 20:00<br />
+                Sábado: 4:30 às 18:00 <br />
+                Domingo: 4:30 às 12:00
               </p>
               <p className="mb-2">
               📞 Telefone: (65) 98121-7834
