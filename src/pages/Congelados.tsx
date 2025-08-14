@@ -349,52 +349,74 @@ const Congelados = () => {
                   </div>
                 </div>
 
-                {/* Conteúdo sem card */}
+                {/* Conteúdo dentro de card */}
                 <div className={`${index % 2 === 1 ? 'lg:order-1' : ''}`}>
                   <div className={`transform transition-all duration-1000 delay-200 ${
                     visibleProducts.includes(method.id)
                       ? 'translate-x-0 opacity-100'
                       : index % 2 === 1 ? '-translate-x-10 opacity-0' : 'translate-x-10 opacity-0'
                   }`}>
-                    <div className="space-y-6">
-                      <div className="flex items-center gap-4 mb-4">
-                        <div className="p-3 bg-brand-yellow/20 rounded-full text-brand-black">
-                          {method.icon}
-                        </div>
-                        <h3 className="text-2xl lg:text-3xl text-brand-black font-bold">
-                          {method.title}
-                        </h3>
-                      </div>
-                      
-                      <div className="flex gap-6 mb-6">
-                        <div className="text-center">
-                          <div className="text-xl lg:text-2xl font-bold text-brand-yellow">{method.temperature}</div>
-                          <div className="text-sm text-brand-black/70 font-medium">Temperatura</div>
-                        </div>
-                        <div className="text-center">
-                          <div className="text-xl lg:text-2xl font-bold text-brand-yellow">{method.time}</div>
-                          <div className="text-sm text-brand-black/70 font-medium">Tempo</div>
-                        </div>
-                      </div>
-                      
-                      <p className="text-base lg:text-lg text-brand-black/80 font-medium leading-relaxed mb-6">
-                        {method.description}
-                      </p>
-                      
-                      <div>
-                        <h4 className="font-bold text-brand-black mb-4 text-lg">Passo a Passo:</h4>
-                        <div className="space-y-3">
-                          {method.steps.map((step, stepIndex) => (
-                            <div key={stepIndex} className="flex items-start gap-3">
-                              <div className="w-6 h-6 bg-brand-yellow rounded-full flex items-center justify-center text-brand-black font-bold text-sm flex-shrink-0 mt-0.5">
-                                {stepIndex + 1}
+                    <Card className="border-2 border-brand-yellow/30 hover:border-brand-yellow hover:shadow-xl transition-all duration-300 bg-brand-white/95 backdrop-blur-sm">
+                      <CardContent className="p-8">
+                        <div className="space-y-6">
+                          <div className="flex items-center gap-4 mb-4">
+                            <div className="flex items-center justify-center w-16 h-16 bg-brand-yellow/20 rounded-full border-2 border-brand-yellow/40">
+                              <div className="text-brand-black">
+                                {method.icon}
                               </div>
-                              <span className="text-brand-black/80 font-medium leading-relaxed text-sm lg:text-base">{step}</span>
                             </div>
-                          ))}
+                            <div>
+                              <h3 className="text-2xl lg:text-3xl font-bold text-brand-black mb-2">
+                                {method.title}
+                              </h3>
+                              <div className="flex items-center gap-4 text-brand-black/70">
+                                <div className="flex items-center gap-2">
+                                  <Thermometer className="w-4 h-4" />
+                                  <span className="font-semibold">{method.temperature}</span>
+                                </div>
+                                <div className="flex items-center gap-2">
+                                  <Clock className="w-4 h-4" />
+                                  <span className="font-semibold">{method.time}</span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <p className="text-brand-black/80 text-base lg:text-lg leading-relaxed font-medium">
+                            {method.description}
+                          </p>
+
+                          <div className="space-y-3">
+                            <h4 className="text-lg font-bold text-brand-black mb-3">
+                              Passo a passo:
+                            </h4>
+                            <ol className="space-y-3">
+                              {method.steps.map((step, stepIndex) => (
+                                <li key={stepIndex} className="flex items-start gap-3">
+                                  <div className="flex-shrink-0 w-6 h-6 bg-brand-yellow text-brand-black font-bold rounded-full flex items-center justify-center text-sm">
+                                    {stepIndex + 1}
+                                  </div>
+                                  <p className="text-brand-black/80 leading-relaxed text-sm lg:text-base font-medium">
+                                    {step}
+                                  </p>
+                                </li>
+                              ))}
+                            </ol>
+                          </div>
+
+                          <div className="mt-6 p-4 bg-brand-yellow/10 border border-brand-yellow/30 rounded-lg">
+                            <div className="flex items-center gap-2 mb-2">
+                              <ChefHat className="w-5 h-5 text-brand-black" />
+                              <span className="font-bold text-brand-black">Dica importante:</span>
+                            </div>
+                            <p className="text-brand-black/80 text-sm">
+                              Para melhores resultados, não descongele as chipas antes do preparo. 
+                              O contraste entre o produto congelado e o calor do forno garante a textura perfeita.
+                            </p>
+                          </div>
                         </div>
-                      </div>
-                    </div>
+                      </CardContent>
+                    </Card>
                   </div>
                 </div>
               </div>
