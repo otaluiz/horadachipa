@@ -180,7 +180,7 @@ const Congelados = () => {
     <>
       <SEOHead 
         title="Produtos Congelados | A Hora da Chipa - Chipas e Pão de Queijo para Assar"
-        description="Chipas congeladas tradicionais paraguaias, pão de queijo mineiro e goiano. Produtos artesanais prontos para assar em casa. Veja nosso catálogo completo!"
+  description="Chipas congeladas tradicionais, pão de queijo mineiro e goiano. Produtos artesanais prontos para assar em casa. Veja nosso catálogo completo!"
         keywords="produtos congelados, chipa congelada, pão de queijo congelado, assar em casa, tradicional, goiabada, carne seca, frango"
       />
       <div className="min-h-screen bg-background">
