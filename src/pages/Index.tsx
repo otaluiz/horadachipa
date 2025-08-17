@@ -26,9 +26,9 @@ const Index = () => {
   return (
     <>
       <SEOHead 
-        title="A Hora da Chipa | Chipas Paraguaias e Pão de Queijo Artesanal em Cuiabá"
-        description="Chipas tradicionais paraguaias, pão de queijo mineiro e produtos congelados artesanais em Cuiabá. Sabor autêntico, qualidade garantida. Peça já seu delivery!"
-        keywords="chipa paraguaia, pão de queijo, Cuiabá, artesanal, delivery, congelados, tradicional, mineiro, goiano, biscoito"
+        title="A Hora da Chipa"
+        description="Chipas tradicionais, pão de queijo mineiro e produtos congelados artesanais em Cuiabá. Sabor autêntico, qualidade garantida. Peça já seu delivery!"
+        keywords="chipas, pão de queijo, Cuiabá, artesanal, delivery, congelados, tradicional, mineiro, goiano, biscoito"
       />
       <motion.div 
         className="min-h-screen"
