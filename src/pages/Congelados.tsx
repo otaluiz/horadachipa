@@ -16,7 +16,7 @@ const Congelados = () => {
       id: 1,
       name: "Chipa Tradicional",
       image: "/embalagens/CHIPA TRADICIONAL.webp",
-      description: "Chipa tradicional de queijo, pronta para assar. Sabor autêntico paraguaio em sua casa.",
+      description: "Chipa tradicional de queijo, pronta para assar. Sabor autêntico em sua casa.",
       ingredients: ["Fécula de mandioca", "Amido modificado", "Leite integral", "Óleo vegetal", "Ovos", "Sal"],
       allergyWarning: "Contém glúten, leite e ovos. Pode conter traços de soja.",
       nutritionalPdf: "/pdf/CHIPA TRADICIONAL 50G 1KG.pdf"

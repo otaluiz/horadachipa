@@ -115,7 +115,7 @@ const MenuSection = () => {
       src: "/carrossel/CHIPA-TRADICIONAL-SITE.webp",
       alt: "Chipa Tradicional Assada",
       title: "Chipa Tradicional",
-      description: "Sabor autêntico paraguaio, crocante por fora e macia por dentro"
+      description: "Sabor autêntico, crocante por fora e macia por dentro"
     },
     {
       src: "/carrossel/CARNE-SECA-SITE.webp", 
